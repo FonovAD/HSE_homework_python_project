@@ -43,3 +43,4 @@ docker compose up --build
 SECRET_KEY=super-secret docker compose up --build
 ```
 # HSE_homework_python_project
+# HSE_homework_python_project
