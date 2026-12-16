@@ -1,11 +1,13 @@
-# Online Shop API
+# HSE homework python project
+
+## Online Shop API
 
 Бэкенд интернет-магазина: каталог товаров, корзина, оформление заказов, отзывы,
 рекламные акции, личный кабинет с историей просмотров и рекомендации товаров на
 основе этой истории.
 
 
-## Возможности
+### Возможности
 
 - Регистрация, аутентификация по JWT, обновление токена с ротацией, смена пароля,
   выход с отзывом refresh-токена.
@@ -27,7 +29,7 @@
   если Redis недоступен).
 
 
-## Запуск через Docker Compose
+### Запуск через Docker Compose
 
 ```bash
 docker compose up --build
@@ -42,5 +44,4 @@ docker compose up --build
 ```bash
 SECRET_KEY=super-secret docker compose up --build
 ```
-# HSE_homework_python_project
-# HSE_homework_python_project
+
